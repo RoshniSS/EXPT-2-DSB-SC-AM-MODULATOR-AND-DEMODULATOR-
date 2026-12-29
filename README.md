@@ -38,6 +38,35 @@ after demodulation.
  Execute the code 
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
+# Code
+<pre>
+clc;
+clear;
+close;
+
+Em = 5;
+Fm = 100;
+Ec = 10;
+Fc = 1000;
+Fs = 10000;
+
+t = 0:1/Fs:0.05;
+
+m = Em * sin(2 * %pi * Fm * t);
+subplot(3,1,1);
+plot(t, m);
+title("Message Signal");
+
+c = Ec * sin(2 * %pi * Fc * t);
+subplot(3,1,2);
+plot(t, c);
+title("Carrier Signal");
+
+dsb = m .* c;
+subplot(3,1,3);
+plot(t, dsb);
+title("DSB-SC Wave");
+</pre>
 # TABULATION
 <img width="1513" height="907" alt="image" src="https://github.com/user-attachments/assets/bec2f4b1-7989-48c9-af07-03b7be416e49" />
 
