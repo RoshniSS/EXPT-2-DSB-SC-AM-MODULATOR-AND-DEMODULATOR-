@@ -78,5 +78,7 @@ title("DSB-SC Wave");
 <img width="1500" height="883" alt="image" src="https://github.com/user-attachments/assets/a9c6cab7-d67c-4763-bac7-05485af64443" />
 
 # RESULT
+<img width="1280" height="721" alt="image" src="https://github.com/user-attachments/assets/97fd087b-b4e8-444e-9602-5dc3db8a7e3f" />
+
 <img width="1600" height="484" alt="image" src="https://github.com/user-attachments/assets/1ac39825-0ede-4248-918d-cdfd38d2d53b" />
 
